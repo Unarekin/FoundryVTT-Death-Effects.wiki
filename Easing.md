@@ -102,9 +102,9 @@ Of these, all except for `none` have `in`, `out`, and `inOut` variants.
     <th>elastic.inOut</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/379ab7c2-2949-4bc7-95a9-9813dd6d3eee" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/6905c8eb-026f-4765-8ac3-612061b370ff" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/9c4b7d60-af97-4a90-a945-7e018ae377fb" /></td>
   </tr>
   <tr>
     <th>expo.in</th>
@@ -112,9 +112,9 @@ Of these, all except for `none` have `in`, `out`, and `inOut` variants.
     <th>expo.inOut</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/d1523f2f-a9ee-440f-a1e0-cab28356589b" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/95ae0bab-3eb7-443f-b616-92403b1526fb" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/4800664b-64c5-4781-b48c-b49c93b84a74" /></td>
   </tr>
   <tr>
     <th>sine.in</th>
@@ -122,9 +122,9 @@ Of these, all except for `none` have `in`, `out`, and `inOut` variants.
     <th>sine.inOut</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/38b2342f-d448-4f9f-9eca-e69f253a4c73" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/ce6e84ff-126a-46bf-a614-59c590a3fb5a" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/6d213802-2082-42f2-a526-b7eae040969c" /></td>
   </tr>
 </table>
 
