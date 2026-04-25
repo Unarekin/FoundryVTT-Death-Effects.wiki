@@ -25,6 +25,8 @@ The following easing functions are supported:
 
 Of these, all except for `none` have `in`, `out`, and `inOut` variants.
 
+# Easing Graphs
+
 <table>
   <tr>
     <th>power1.in</th>
