@@ -29,3 +29,18 @@ These buttons allow for several options to import and export settings.
 
 # Automatically Triggering Effects
 
+There are three configuration options that are pertinent when automatically triggering death effects for a token:
+- **Enable Death Effects** must be enabled to automatically trigger the effects at all
+- **Trigger Condition** There are three options for trigger conditions that can be configured:
+  - **Actor Resource** When selected, will check for a given property on the actor to become 0.
+  - **Status Effect** When selected, death effects will be triggered when the actor gains the selected status effect
+  - **Active Effect** When selected, effects will trigger automatically when the actor gains an Active Effect by the given name, whether that be from the Active Effect being created or being activated.
+- The third option is either the status effect, resource, or Active Effect to use as a trigger.
+
+# Automatically Hiding Token
+
+When the **Auto-Hide** option is enabled, the token will be marked as hidden when the effect sequence has finished.  This way, non-GM players won't see the token on the canvas, but GMs will still be able to manage the token in order to delete it, move it to the side, etc.
+
+When the **Auto-Transparent** option is enabled, the token's opacity will be set to 0 when the death effect sequence has finished.
+
+See also:  [Timeline Editor](Timeline-Editor)
