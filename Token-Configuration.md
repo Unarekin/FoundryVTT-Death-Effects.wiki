@@ -1,4 +1,4 @@
-<img width="628" align="right" alt="image" src="https://github.com/user-attachments/assets/775255a7-14f9-46b6-ad3c-901dd1286454" />
+<img width="450" align="right" alt="image" src="https://github.com/user-attachments/assets/775255a7-14f9-46b6-ad3c-901dd1286454" />
 
 # Configuration Source
 
