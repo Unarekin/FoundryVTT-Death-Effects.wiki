@@ -62,9 +62,9 @@ Of these, all except for `none` have `in`, `out`, and `inOut` variants.
     <th>power4.inOut</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/ab5061da-c93f-4771-af3c-70cf8e22d67a" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/36578629-0621-47be-962e-aaba70bdfe87" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/557f1851-7e1f-4415-a3ee-79ade1e045d5" /></td>
   </tr>
   <tr>
     <th>back.in</th>
@@ -72,9 +72,9 @@ Of these, all except for `none` have `in`, `out`, and `inOut` variants.
     <th>back.inOut</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/23c6fc64-70c3-4990-8ae8-2434c68c1d3f" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/b4b114c3-ec08-4e70-a5de-315130f6b62a" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/a25998d1-d648-4cb1-b79c-bd828c78ec40" /></td>
   </tr>
   <tr>
     <th>bounce.in</th>
