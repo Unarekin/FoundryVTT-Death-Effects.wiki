@@ -26,4 +26,4 @@ All effects have several properties in common:
 - **Label**: This is text that is displayed on the effects list in the timeline editor, if provided
 - **Start**: The amount of time, in milliseconds, from the beginning of the sequence to trigger this particular effect.
 - **Duration**: Most, but not all, effects have a duration field.  This is the length of the effect, given in milliseconds.
-- **Easing:** Several of the effects have an easing property.  See the [Easing](https://github.com/Unarekin/FoundryVTT-Death-Effects/wiki/Easing) page in the wiki for more information on this property.
+- **Easing:** Several of the effects have an easing property.  See the [Easing](Easing) page in the wiki for more information on this property.
