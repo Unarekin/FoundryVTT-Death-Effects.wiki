@@ -6,4 +6,4 @@
   - [Actor Type Configurations](Game-Settings#actor-type-configurations)
 - [Editing Effects on a Token](Editing-Effects-on-a-Token)
 - [Macros](Macros)
-- [Automatically Triggering Effects](Automatically-Triggering-Effects)
+- [Automatically Triggering Effects](Token-Configuration#automatically-triggering-effects)
