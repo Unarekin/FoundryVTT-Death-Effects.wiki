@@ -82,9 +82,9 @@ Of these, all except for `none` have `in`, `out`, and `inOut` variants.
     <th>bounce.inOut</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/64da4df8-b919-4fed-8838-aeed82bebca2" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/d3549326-ba11-4ebf-8dbe-013c95cfb2eb" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/f1ce2a1d-06ff-4d7c-9b5d-02295994d7aa" /></td>
   </tr>
   <tr>
     <th>circ.in</th>
@@ -92,9 +92,9 @@ Of these, all except for `none` have `in`, `out`, and `inOut` variants.
     <th>circ.inOut</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/4694c7f8-226e-43a9-9eaa-87f1c523b50d" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/18439272-d8d3-4f61-865d-23a9c5a74d46" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/084742be-1975-4af0-a01b-dfad39341942" /></td>
   </tr>
   <tr>
     <th>elastic.in</th>
