@@ -25,6 +25,110 @@ The following easing functions are supported:
 
 Of these, all except for `none` have `in`, `out`, and `inOut` variants.
 
+<table>
+  <tr>
+    <th>power1.in</th>
+    <th>power1.out</th>
+    <th>power1.inOut</th>
+  </tr>
+  <tr>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/8039038f-bd7e-4996-a952-ec3170bfb49a" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/1f2abd5f-4afe-4fbd-a376-906a9a3069b6" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/250a54a6-90ca-4363-a8f5-ef0bee81044b" /></td>
+  </tr>
+  <tr>
+    <th>power2.in</th>
+    <th>power2.out</th>
+    <th>power2.inOut</th>
+  </tr>
+  <tr>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/eb3c159c-552e-4bbb-ab05-886a7c1f08a9" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/788305a1-cf73-44ce-b7e5-9248cdcae827" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/ff034416-d05a-451c-9804-b4d71c9c3fcb" /></td>
+  </tr>
+  <tr>
+    <th>power3.in</th>
+    <th>power3.out</th>
+    <th>power3.inOut</th>
+  </tr>
+  <tr>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/86f120cd-e0c7-445c-8bd9-f44aed164ab2" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/faa1f805-e0b6-4e09-8d04-70b51ea10473" /></td>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/8aa3003d-15d7-4351-a00d-caa2ad8b549b" /></td>
+  </tr>
+  <tr>
+    <th>power4.in</th>
+    <th>power4.out</th>
+    <th>power4.inOut</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>back.in</th>
+    <th>back.out</th>
+    <th>back.inOut</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>bounce.in</th>
+    <th>bounce.out</th>
+    <th>bounce.inOut</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>circ.in</th>
+    <th>circ.out</th>
+    <th>circ.inOut</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>elastic.in</th>
+    <th>elastic.out</th>
+    <th>elastic.inOut</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>expo.in</th>
+    <th>expo.out</th>
+    <th>expo.inOut</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>sine.in</th>
+    <th>sine.out</th>
+    <th>sine.inOut</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+
 # Easing Parameters
 
 <img width="360" align="right" alt="image" src="https://github.com/user-attachments/assets/6af60dcb-baaa-4629-9318-a60959e9ee3c" />
