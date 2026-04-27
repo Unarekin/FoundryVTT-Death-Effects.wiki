@@ -1,5 +1,3 @@
-# Crumble
-
 [Crumble Preview](https://github.com/user-attachments/assets/ad41e5dd-d7cf-416a-8cdf-9da65cc246e9)
 
 The Crumble effect causes the token's sprite to fall to pieces by individual pixels.
