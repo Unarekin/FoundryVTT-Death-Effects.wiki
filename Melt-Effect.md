@@ -1,5 +1,3 @@
-# Melt
-
 [Melt Preview.webm](https://github.com/user-attachments/assets/9022608d-58ed-44c3-a497-c91941514eb6)
 
 The Melt effect causes the token to "melt" not unlike level transitions in a certain class FPS.
