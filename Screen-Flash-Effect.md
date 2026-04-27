@@ -1,5 +1,3 @@
-# Screen Flash
-
 [Screen Flash Preview.webm](https://github.com/user-attachments/assets/0fa49c11-9860-4423-b5fc-d517ba5811d0)
 
 As the name might suggest, this effect flashes the screen a given color.
