@@ -1,5 +1,3 @@
-# Dust
-
 [Dust Preview.webm](https://github.com/user-attachments/assets/beaea5eb-ee88-4c51-90e3-abafef64f22e)
 
 The Dust effect is similar to the [Crumble](Crumble) effect, but affects the entire token at once, causing it to break apart and each section to fly off in a particular direction, not unlike a certain superhero movie.
