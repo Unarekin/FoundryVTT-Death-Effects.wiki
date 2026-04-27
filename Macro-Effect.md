@@ -1,5 +1,3 @@
-# Macro
-
 The Macro effect will trigger a macro, as the name might suggest.
 
 # Settings
