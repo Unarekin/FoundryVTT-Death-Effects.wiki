@@ -1,5 +1,3 @@
-# Fade
-
 [Fade Preview.webm](https://github.com/user-attachments/assets/61caaff7-30ff-48f5-831e-18db6dd08602)
 
 The Fade effect is exactly what you would expect.
