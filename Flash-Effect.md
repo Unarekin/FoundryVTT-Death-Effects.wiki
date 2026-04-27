@@ -1,5 +1,3 @@
-# Flash
-
 [Flash Preview.webm](https://github.com/user-attachments/assets/fee4d2fe-08f9-4b1d-abb9-a5e7b035dabb)
 
 The Flash effect changes the token's color for a period of time.
