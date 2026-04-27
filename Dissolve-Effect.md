@@ -1,5 +1,3 @@
-# Dissolve
-
 [Dissolve Preview.webm](https://github.com/user-attachments/assets/144ac827-af5f-4561-a960-a9736ebb1c71)
 
 This effect causes the token to disappear in blocks
