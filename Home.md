@@ -17,6 +17,7 @@
   - [Melt](Melt-Effect)
   - [Screen Flash](Screen-Flash-Effect)
   - [Screen Shake](Screen-Shake-Effect)
+  - [Shake](Shake-Effect)
   - [Slide](Slide-Effect)
   - [Sound](Sound-Effect)
   - [Sprite Animations](Sprite-Animations-Effect)
